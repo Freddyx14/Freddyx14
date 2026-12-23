@@ -5,7 +5,6 @@
 <div align="center">
   <a href="https://freddynanez.lat"><b>Portfolio</b></a> ·
   <a href="https://www.loopmind.lat/"><b>Loopmind</b></a> ·
-  <a href="https://ai-chat-freddy.vercel.app/"><b>Ask my AI about me</b></a> ·
   <a href="https://www.linkedin.com/in/freddy-%C3%B1a%C3%B1ez-4b0a1b267/"><b>LinkedIn</b></a>
 </div>
 
@@ -30,7 +29,6 @@ I want to talk to people who are building something. Especially if they're start
 | **Zegen** | A finance copilot for young people in Peru who want to understand their money without it feeling like homework. | [Live](https://zegen.loopmind.lat/) |
 | **Sift** | An autonomous sourcing agent. A 7-stage AI pipeline that processed 304 real purchase requests across 6 languages, 19 countries, and 3 currencies. Built in 36 hours. | START Hack 2026, St. Gallen |
 | **LuzIA** | An emotional-support AI companion built on psychological frameworks, with red-flag detection that escalates by a safety manual. | 2nd place of 800+, National AI Hackathon |
-| **AI Chat Freddy** | A chatbot trained on my story. Ask it anything you want to know about me. | [Live](https://ai-chat-freddy.vercel.app/) |
 
 <br>
 
